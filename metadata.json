@@ -1,0 +1,7 @@
+{
+  "name": "BARRERO TRANSLATE EN VIVO",
+  "description": "A high-fidelity Push-to-Talk translator application for face-to-face conversations, featuring manual triggers, noise suppression, and high-quality voice synthesis.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
